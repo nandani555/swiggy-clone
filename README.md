@@ -37,13 +37,16 @@ Build Tool: Parcel
 
 Clone the repo
 
-git clone https://github.com/your-username/swiggy-clone.git
+git clone https://github.com/nandani555/swiggy-clone.git
 cd swiggy-clone
 
 
 Install dependencies
 
 npm install
+Run the development server
+
+npm run dev
 Open in browser
 🎯 Future Improvements
 
@@ -58,6 +61,4 @@ Open in browser
 
 This project is for educational purposes only. It is not affiliated with or endorsed by Swiggy.
 
-Run the development server
 
-npm run dev
